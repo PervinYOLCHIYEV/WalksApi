@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ASUS\\Desktop\\TestWalk\\TestWalks.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB850D5-C5D1-4A97-9F0C-0A86C822A099}|TestWalks\\TestWalks.csproj|c:\\users\\asus\\desktop\\testwalk\\testwalks.api\\testwalks\\repositories\\tokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB850D5-C5D1-4A97-9F0C-0A86C822A099}|TestWalks\\TestWalks.csproj|solutionrelative:testwalks\\repositories\\tokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB850D5-C5D1-4A97-9F0C-0A86C822A099}|TestWalks\\TestWalks.csproj|c:\\users\\asus\\desktop\\testwalk\\testwalks.api\\testwalks\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB850D5-C5D1-4A97-9F0C-0A86C822A099}|TestWalks\\TestWalks.csproj|solutionrelative:testwalks\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB850D5-C5D1-4A97-9F0C-0A86C822A099}|TestWalks\\TestWalks.csproj|c:\\users\\asus\\desktop\\testwalk\\testwalks.api\\testwalks\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB850D5-C5D1-4A97-9F0C-0A86C822A099}|TestWalks\\TestWalks.csproj|solutionrelative:testwalks\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\TestWalk\\TestWalks.API\\TestWalks\\Program.cs",
+              "RelativeDocumentMoniker": "TestWalks\\Program.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\TestWalk\\TestWalks.API\\TestWalks\\Program.cs",
+              "RelativeToolTip": "TestWalks\\Program.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAAAJ8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T20:18:16.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\TestWalk\\TestWalks.API\\TestWalks\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "TestWalks\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\TestWalk\\TestWalks.API\\TestWalks\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "TestWalks\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwCEAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T19:27:46.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TokenRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\TestWalk\\TestWalks.API\\TestWalks\\Repositories\\TokenRepository.cs",
+              "RelativeDocumentMoniker": "TestWalks\\Repositories\\TokenRepository.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\TestWalk\\TestWalks.API\\TestWalks\\Repositories\\TokenRepository.cs",
+              "RelativeToolTip": "TestWalks\\Repositories\\TokenRepository.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCsAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T19:25:54.734Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

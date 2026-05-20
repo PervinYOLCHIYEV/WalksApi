@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "TestWalks\\TestWalks.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "TestWalksUI\\TestWalksUI.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
